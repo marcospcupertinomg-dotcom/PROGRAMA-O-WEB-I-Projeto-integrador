@@ -13,7 +13,7 @@
       <nav>
         <a href="#inicio" data-voltar>Início</a>
         <a href="#ferramentas" data-voltar>Ferramentas</a>
-        <a href="#sobre">Sobre</a>
+        <a href="#sobre" data-voltar>Sobre</a>
       </nav>
     </div>
   </header>
@@ -54,7 +54,7 @@
 
       <section id="sobre" class="sobre">
         <h2 class="titulo-secao">Sobre</h2>
-        <p>Projeto Integrador de Programação Web I.</p>
+        <p>Projeto Integrador de Programação Web I (IF Sudeste MG, Campus Barbacena).</p>
       </section>
     </div>
 
