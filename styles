@@ -43,7 +43,7 @@ button:focus-visible { outline: 3px solid #f0952a; outline-offset: 2px; }
 .rodape { background: #e3ebfa; text-align: center; padding: 16px; font-size: .9rem; }
 
 /* ===== Entrega 3: ferramentas, formulários e resultados ===== */
-.container { min-height: calc(100vh - 130px); }
+main.container { min-height: calc(100vh - 130px); }
 [hidden] { display: none !important; }
 
 .voltar { background: transparent; color: var(--azul); padding: 18px 0 12px; font-weight: 600; }
