@@ -1,6 +1,6 @@
-// ===== Central de Utilidades: DOM, eventos e formulários =====
+// ===== Central de Utilidades - Entrega Final =====
 
-// ---------- Funções de cálculo (reaproveitadas das etapas anteriores) ----------
+// ---------- Funções de cálculo -------
 
 function calcularPrecoFinal(preco, percentual) {
   return preco - (preco * percentual) / 100;
